@@ -1,0 +1,36 @@
+.shortWrapper{
+    margin: 25px 0;
+    background-image: url('/public/assets/actors/shortback.png');
+    border-radius: 20px;
+}
+
+.shade{
+    background: rgba(0, 0, 0, 0.54);
+    border-radius: 20px;
+}
+
+.title{
+    text-align: center;
+    color: white;
+    font-weight: 700;
+    font-size: 40px;
+    padding: 25px 0;
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.shopBtn{
+    width: fit-content;
+    color: black;
+    font-weight: 700;
+    text-align: center;
+    background: #F3CC00;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}

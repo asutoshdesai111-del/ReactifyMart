@@ -1,0 +1,143 @@
+.productDetailWrapper{
+    margin: 50px 0;
+}
+
+.mainImage{
+    width: 100%;
+    height: 500px;
+}
+
+.itemSup{
+    width: 80px;
+    height: 80px;
+    margin-right:10px;
+}
+
+.activePro{
+    border: #e3006d solid 4px;
+}
+
+.mainImage img, .itemSup img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.supportiveImages{
+    display: flex;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+}
+
+.supImg{
+    flex: 0 0 auto;
+    padding: 10px 0;
+    display: flex;
+}
+
+a{
+    text-decoration: none;
+}
+
+.productName{
+    font-size: 40px;
+    font-weight: 700;
+    padding-bottom: 6px;
+    border-bottom: solid #e3006d 6px;
+}
+
+.productDesc{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 26px;
+    margin: 15px 0;
+}
+
+.productShare{
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.discount{
+    width: max-content;
+    background: #D83AFF;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.shareTag{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid #e3006d 2px;
+    border-radius: 5px;
+    padding: 3px 6px;
+}
+
+.shareIcon{
+    width: 30px;
+    height: 30px;
+   
+}
+
+.shareIcon img{
+    width: 100%;
+}
+
+.shareText{
+    font-weight: 600;
+    margin-right: 5px;
+    text-transform: capitalize;
+}
+
+.available{
+margin-top: 30px;
+text-transform: uppercase;
+font-weight: 700;
+}
+
+.offers{
+    display: flex;
+    align-items: center;
+}
+
+.offerIcon{
+    width: 40px;
+    height: 40px;
+    margin-right: 25px;
+    display: flex;
+    align-items: center;
+}
+
+.offerIcon img{
+    width: 100%;
+}
+
+.offerDetail{
+    font-size: 16px;
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+.proPrice{
+    font-size: 40px;
+    font-weight: 700;
+    padding-bottom: 6px;
+}
+
+.proBuy{
+    width: fit-content;
+    border-radius: 5px;
+    font-size: 18px;
+    padding: 10px 25px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: white;
+    margin-right: 20px;
+    cursor: pointer;
+}

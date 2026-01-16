@@ -1,0 +1,12 @@
+.searchResult{
+    margin: 5px 0;
+    border-radius: 10px;
+    background: #F4F4F4;
+    padding: 10px 15px;
+    box-shadow:3px 3px 3px rgba(0, 0, 0, 0.5);
+}
+
+.query{
+    font-weight: 600;
+    font-size: 18px;
+}

@@ -1,0 +1,21 @@
+.categoryHead {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.span {
+  color: #e3006d;
+}
+
+.catSec {
+  margin: 10px 0;
+  display: flex;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  white-space: nowrap;
+}
+
+.catSec::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}

@@ -1,0 +1,140 @@
+.orderWrapper{
+    margin: 20px 0;
+    border-radius: 20px;
+}
+
+.summaryBox{
+    border: solid #e7e7e7 2px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 6px #ad9696;
+    padding: 20px;
+}
+
+.summaryTitle{
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+
+.coupon{
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.applyBtn{
+    width: 35%;
+background: #e300de;
+color: white;
+text-align: center;
+padding: 5px 10px;
+border-radius: 6px;
+cursor: pointer;
+}
+
+.hr{
+    background: black;
+    height: 3px;
+    margin: 0;
+}
+
+.inputBar{
+    width: 65%;
+    background: #eeeeee;
+    border: solid black 1px;
+    border-radius: 5px;
+font-size: 16px;
+color: black;
+font-weight: 500;
+}
+
+.applySlogan{
+    color: black;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.pricing{
+    padding: 10px 0;
+}
+
+.para{
+    color: #6a6a6a;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.grandTotal{
+    font-size: 22px;
+    color: black;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 20px;
+}
+
+.paymentOption{
+    border: solid #e7e7e7 2px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 6px #ad9696;
+    margin: 20px 0;
+    padding:10px
+}
+
+.cash{
+    color: #6a6a6a;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 10px 0;
+}
+
+.form-container {
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #eeeeee;
+    border: 3px solid #bfbfbf;
+    border-radius: 4px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    color: black;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.field-error {
+    color: #ff0000;
+    font-size: 0.875em;
+    margin-top: 5px;
+}
+
+.orderBtn {
+    width: 100%;
+    padding: 10px;
+    background-color: #e300de;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.orderBtn:disabled {
+    background-color: #cccccc;
+}
