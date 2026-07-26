@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 350" width="350" height="350">
+  <path d="M120 90l55-35 55 35v170h-110z" fill="#f5f5f5" stroke="#90a4ae" stroke-width="3"/>
+  <path d="M120 90h110l-20-25h-70z" fill="#e3f2fd" stroke="#90a4ae" stroke-width="3"/>
+  <rect x="135" y="150" width="80" height="45" fill="#1e88e5" opacity="0.85"/>
+  <text x="175" y="178" font-size="16" fill="#fff" text-anchor="middle" font-family="Arial">MILK</text>
+</svg>

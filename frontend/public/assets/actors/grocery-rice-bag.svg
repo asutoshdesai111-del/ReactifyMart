@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 350" width="350" height="350">
+  <path d="M130 80h90l15 40c15 20 15 120-5 150-8 12-22 20-40 20h-30c-18 0-32-8-40-20-20-30-20-130-5-150z" fill="#f2e4c4" stroke="#c9b384" stroke-width="3"/>
+  <rect x="140" y="150" width="70" height="55" fill="#c62828" opacity="0.85"/>
+  <text x="175" y="182" font-size="15" fill="#fff" text-anchor="middle" font-family="Arial">RICE</text>
+</svg>

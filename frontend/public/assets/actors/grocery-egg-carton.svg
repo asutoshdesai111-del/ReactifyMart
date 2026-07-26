@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 350" width="350" height="350">
+  <rect x="85" y="130" width="180" height="110" rx="10" fill="#e8d9b5" stroke="#c2ad7c" stroke-width="3"/>
+  <ellipse cx="125" cy="170" rx="20" ry="26" fill="#fff8ec"/>
+  <ellipse cx="175" cy="170" rx="20" ry="26" fill="#fff8ec"/>
+  <ellipse cx="225" cy="170" rx="20" ry="26" fill="#fff8ec"/>
+  <ellipse cx="125" cy="210" rx="20" ry="20" fill="#fff8ec" opacity="0.6"/>
+  <ellipse cx="175" cy="210" rx="20" ry="20" fill="#fff8ec" opacity="0.6"/>
+  <ellipse cx="225" cy="210" rx="20" ry="20" fill="#fff8ec" opacity="0.6"/>
+</svg>

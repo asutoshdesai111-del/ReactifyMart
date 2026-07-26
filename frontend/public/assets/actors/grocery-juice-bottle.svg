@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 350" width="350" height="350">
+  <path d="M155 60h40v30l15 15v185h-70v-185l15-15z" fill="#fb8c00"/>
+  <rect x="150" y="50" width="50" height="18" rx="4" fill="#e65100"/>
+  <rect x="140" y="150" width="70" height="60" fill="#fff3e0" opacity="0.9"/>
+  <text x="175" y="185" font-size="14" fill="#e65100" text-anchor="middle" font-family="Arial">JUICE</text>
+</svg>
