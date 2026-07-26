@@ -39,12 +39,14 @@ function Product() {
       {curProduct && <ProductDetail pageData={curProduct} />}
       {curProduct && <ProductDescription padding="50px 0" bgColor="#FDD6EF" pageData={curProduct} />}
       <ShortCard title="Get The Best Deals For Headphones" />
-      <ProductsBar
-        title="Related"
-        background="white"
-        data={product}
-        category="Fashion"
-      />
+      {curProduct && (
+        <ProductsBar
+          title="Related"
+          background="white"
+          data={product}
+          category={curProduct.category}
+        />
+      )}
       <Footer />
     </>
   );
