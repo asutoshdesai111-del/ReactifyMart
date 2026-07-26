@@ -7,10 +7,13 @@ const productSchema = new mongoose.Schema({
   discount: Number,
   offers: Object,
   category: String,
+  brand: String,
   rating: Number,
   price: Number,
   prodata: Object,
-  sellerInfo: Object
+  sellerInfo: Object,
+  productBannerImg: String,
+  referenceImg: Object
 });
 
 module.exports = mongoose.model("product", productSchema);

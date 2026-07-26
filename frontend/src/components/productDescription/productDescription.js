@@ -3,7 +3,7 @@ import "./main.css";
 
 function ProductDescription(props) {
   const [activeTab, setActiveTab] = useState("description");
-  const sellerData = props.pageData.sellerinfo;
+  const sellerData = props.pageData.sellerInfo;
   const productDesc = props.pageData.prodata;
   const back = props.bgColor;
   const pad = props.padding;
