@@ -1,0 +1,105 @@
+.topCardWrap{
+    flex:  0 0 auto;
+    border: solid #FF7A7A 2px;
+    border-radius: 15px;
+    display: flex;
+    width: 480px;
+    height: fit-content;
+    max-height: 180px;
+    margin: 10px;
+}
+
+.topCardImg{
+    width: 34%;
+}
+
+.topCardImg img{
+    width: 100%;
+    border-radius: 15px 0 0 15px;
+}
+
+.topCardDetail{
+    width: 66%;
+    padding: 10px;
+}
+
+.topCardHead{
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.topCardDesc{
+    color: #5C5C5C;
+    font-size: 12px;
+    font-weight: 500;
+    text-wrap: wrap;
+}
+
+.topCardTags{
+    display: flex;
+    justify-content: space-between;
+}
+
+.rating{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 5px 0;
+}
+
+.ratingIcon img{
+height: 25px;
+width: 25px;
+}
+
+.ratingNumber{
+    font-weight: 600;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.discountTag{
+    color: white;
+    font-weight: 500;
+    background:#FF0099;
+    padding: 5px 15px;
+    border-radius: 10px;
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+.discountText{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.values{
+    width: 80px;
+    height: 80px;
+    background: #FFA959;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.price{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.buyNow{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    background: black;
+    border-radius: 5px;
+    border: solid red 2px;
+    font-size: 12px;
+    color: white;
+}
+
+.redirect{
+    text-decoration: none;
+    color: black;
+}

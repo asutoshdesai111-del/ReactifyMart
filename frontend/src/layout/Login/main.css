@@ -1,0 +1,160 @@
+.loginWrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loginContent{
+  border: solid white 3px;
+  border-radius: 25px;
+  width: 80%;
+  position: relative;
+  background-image: linear-gradient(90deg, #220255, #23000B);
+}
+
+.intro{
+  width: 40%;
+  padding: 25px;
+  background-image: url("../../../public/assets/loginBack.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  border-radius: 25px 0 0 25px;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo{
+ width: 100%;
+}
+
+.logo img{
+  width: 100%;
+}
+
+.hr{
+  background: white;
+  height: 5px;
+  margin: 20px 0;
+  width: 100%;
+}
+
+.slogan{
+  width: 100%;
+  color: white;
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-size: 16px;
+  text-align: center;
+
+}
+
+.btnClose{
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  color: white;
+  background-image: linear-gradient(90deg, #220255, #23000B);
+  border: solid white 2px;
+  border-radius: 50%;
+  font-size: 40px;
+  right: 5%;
+  top: 12%;
+}
+
+.formsSection{
+  width: 60%;
+  padding: 25px;
+}
+
+.formHead{
+  color: white;
+  font-weight: 600;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 2px;
+  text-transform: capitalize;
+  margin-top: 46px;
+}
+
+.tab-title-login{
+  color: white;
+  font-weight: 400;
+  margin-right: 20px;
+  padding: 5px 15px;
+}
+
+.formContainer{
+  width: 80%;
+  margin: auto;
+  padding: 30px 0;
+}
+
+input{
+  width: 100%;
+  padding: 5px;
+  border-radius: 5px;
+  margin: 5px;
+}
+
+label{
+  color: white;
+  letter-spacing: 1px;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.error{
+  color: #e3006d;
+  font-weight: 700;
+}
+
+.signBtns{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sign{
+  width: 34%;
+  background: #e3006d;
+  color: white;
+  letter-spacing: 1px;
+  
+  font-weight: 500;
+  border-radius: 6px;
+  padding: 10px;
+  margin: 15px 0;
+}
+
+.popup{
+  padding: 10px 40px;
+  border-radius: 5px;
+  letter-spacing: 0.5px;
+  color: white;
+  font-weight: 500;
+  font-size: 18px;
+  position: absolute;
+  top: 6%;
+  animation: slide-up 2s;
+}
+
+@keyframes slide-up {
+  0%{
+  transform: translateY(-5em);
+  opacity: 0;
+  }
+  100%{
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

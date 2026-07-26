@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Aladin&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.categoryBox{
+    height: 160px;
+    width: 180px;
+    flex: 0 0 auto;
+    background-image: linear-gradient(180deg, #F2A308, #FFE6CB);
+    border-radius: 10px;
+    margin: 5px;
+}
+
+.box{
+    padding: 10px;
+}
+
+.boxImage{
+    width: 60%;
+    margin: auto;
+}
+
+.boxImage img{
+width: 100% ;
+}
+
+.boxTitle{
+    text-align: center;
+    font-family: "Aladin", system-ui;
+    font-size: 24px;
+    letter-spacing: 1px;
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+.redirect{
+    text-decoration: none;
+}

@@ -1,0 +1,32 @@
+.mainSaleBox{
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 10px;
+    margin: 10px;
+    max-width: 46%;
+    max-height:265px;
+}
+
+.content{
+    padding: 25px;
+}
+
+.tag{
+    color: #8F3012;
+    font-size: 14px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.headLine{
+    max-width: 400px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+
+.icon img{
+    width: 100%;
+}

@@ -1,0 +1,29 @@
+.button{
+    border-radius: 25px;
+    max-width: 140px;
+    margin: 20px 0;
+}
+
+.button:active{
+    border-radius: 25px;
+}
+
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.text{
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.arrowImg{
+    width: 10px;
+    margin-left: 15px;
+}
+
+.arrowImg img{
+    width: 100%;
+}

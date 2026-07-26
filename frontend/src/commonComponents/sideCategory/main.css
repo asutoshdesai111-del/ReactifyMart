@@ -1,0 +1,35 @@
+.section{
+    padding: 10px;
+}
+
+.sectionTitle{
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 18px;
+}
+
+.sectionHr{
+    background: #e300de;
+    height: 3px;
+    width: 100%;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.eachFilter{
+    display: flex;
+    padding: 0 10px;
+    align-items: center;
+}
+
+.eachFilter input{
+    width: fit-content;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.eachTitle{
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+}

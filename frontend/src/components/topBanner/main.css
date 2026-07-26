@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Aladin&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.mainCarousel{
+    background: #FFD7C0;
+    padding: 30px;
+}
+
+.textContent{
+font-weight: 700;
+margin: 100px;
+}
+
+.textTitle{
+    font-size: 30px;
+}
+
+.span{
+    color: #E3006D;
+}
+
+.slide2{
+    width: 40px !important;
+    background-color: #E3006D !important;
+    border-radius: 5px !important;
+    height: 6px !important;
+}
+
+.textHead{
+    font-size: 6em;
+    letter-spacing: 2px;
+    font-family: "Aladin", system-ui;
+}
+
+.leftWrap{
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.imageContent{
+    width: 80%;
+}
+
+.imageContent img{
+    width: 100%;
+}
+
+.carousel-control-next, .carousel-control-prev{
+    width: 30px;
+}
