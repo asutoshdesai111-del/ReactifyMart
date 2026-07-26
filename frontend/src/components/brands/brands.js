@@ -1,13 +1,13 @@
 import React, { useEffect, useState } from "react";
 import "./main.css";
-import axios from "axios";
+import api from "../../api";
 import { Link } from "react-router-dom";
 
 function Brands(props) {
   const [brands, setBrands] = useState([]);
   useEffect(() => {
-    axios
-      .get("http://127.0.0.1:3001/api/brands")
+    api
+      .get("/api/brands")
       .then((response) => {
         setBrands(response.data);
       })

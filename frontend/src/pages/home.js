@@ -8,12 +8,12 @@ import ProductsBar from "../components/ProductsBar/ProductsBar";
 import Brands from "../components/brands/brands";
 import TopRated from "../components/topRated/topRated";
 import ShortCard from "../commonComponents/shortCards/shortCard";
-import axios from "axios";
+import api from "../api";
 
 function Home() {
   const [product, setProduct] = useState([]);
   useEffect(() => {
-    axios.get("http://127.0.0.1:3001/api/products").then((response) => {
+    api.get("/api/products").then((response) => {
       const data = response.data;
       setProduct(data);
     });

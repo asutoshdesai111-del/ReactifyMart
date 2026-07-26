@@ -6,8 +6,8 @@ function ProductsBar(props) {
   const category = props.category;
   const productData = props.data;
   const filteredData = [];
-  productData.map((item) => {
-    if (item.category == category) {
+  productData.forEach((item) => {
+    if (item.category === category) {
       filteredData.push(item);
     }
   });

@@ -10,7 +10,7 @@ function Shop(props) {
       <div className='btn'>
             <div className='text' style={{color: props.textColor, fontWeight: props.fontWeight}}>Shop Now</div>
             <div className='arrowImg'>
-            <img src='../assets/footIcons/greater.svg'/>
+            <img src='../assets/footIcons/greater.svg' alt=''/>
             </div>
         </div>
       </Link>

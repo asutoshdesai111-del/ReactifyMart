@@ -9,8 +9,8 @@ function MatchedCategory(props) {
   };
 
   let filtered;
-  if(type == "category"){
-    if (category == "all") {
+  if(type === "category"){
+    if (category === "all") {
         filtered = data;
       } else {
         filtered = data.filter(
@@ -18,7 +18,7 @@ function MatchedCategory(props) {
         );
       }
   }else{
-      if (category == "all") {
+      if (category === "all") {
         filtered = data;
       } else {
         filtered = data.filter(
@@ -30,11 +30,11 @@ function MatchedCategory(props) {
 
   return (
     <>
-    {type == "category" ?<div className="matchedWrapper">
+    {type === "category" ?<div className="matchedWrapper">
         {filtered.length > 0 ? (
           <>
             <div className="container">
-              {category == "all" ? (
+              {category === "all" ? (
                 <div className="currentSearch">
                   Current result for
                   <span className="currentCardSearch"> All Category</span>
@@ -68,7 +68,7 @@ function MatchedCategory(props) {
       {filtered.length > 0 ? (
         <>
           <div className="container">
-            {category == "all" ? (
+            {category === "all" ? (
               <div className="currentSearch">
                 Current result for
                 <span className="currentCardSearch"> All Brands</span>

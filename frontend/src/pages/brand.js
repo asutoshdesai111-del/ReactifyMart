@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import Header from '../layout/header/header'
 import Footer from '../layout/footer/footer'
 import { useParams } from 'react-router-dom';
-import axios from 'axios';
+import api from '../api';
 import MatchedCategory from '../components/matchedCategory/matchedCategory';
 
 function Brand() {
@@ -11,7 +11,7 @@ function Brand() {
 
     useEffect(() => {
         // Simulating fetching all products. Ideally, this should be filtered on the backend.
-        axios.get("http://127.0.0.1:3001/api/products").then((response) => {
+        api.get("/api/products").then((response) => {
           setData(response.data)
         });
       }, []); // Re-fetch/Filter whenever categories or brand changes

@@ -5,7 +5,7 @@ import ProductsBar from "../components/ProductsBar/ProductsBar";
 import ShortCard from "../commonComponents/shortCards/shortCard";
 import ProductDetail from "../components/ProductDetails/productDetail";
 import ProductDescription from "../components/productDescription/productDescription";
-import axios from "axios";
+import api from "../api";
 import { useParams } from "react-router-dom";
 
 function Product() {
@@ -15,7 +15,7 @@ function Product() {
   let { productID } = useParams();
 
   useEffect(() => {
-    axios.get("http://127.0.0.1:3001/api/products").then((response) => {
+    api.get("/api/products").then((response) => {
       const data = response.data;
       setProducts(data);
     });

@@ -1,14 +1,14 @@
 import React, { useEffect, useState } from 'react'
 import './main.css'
 import CategoryBox from '../../commonComponents/categoryBox/categoryBox'
-import axios from 'axios'
+import api from '../../api'
 
 function Category() {
 
   const [categoryData, setCategoryData] = useState([]);
 
   useEffect(()=>{
-    axios.get("http://127.0.0.1:3001/api/categories")
+    api.get("/api/categories")
     .then((response)=>{
       setCategoryData(response.data);
     })

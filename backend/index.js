@@ -22,7 +22,11 @@ app.use('/api/brands', require('./routes/brand-route'));
 app.use('/api/login', require('./routes/login-route'));
 app.use('/api/signup', require('./routes/signup-route'));
 app.use('/api/create-order', require('./routes/create-order'));
-// Start server
-app.listen(port, () => {
-  console.log(`Server started on port ${port}`);
-});
+// Start server (skip when imported as a serverless function, e.g. on Vercel)
+if (require.main === module) {
+  app.listen(port, () => {
+    console.log(`Server started on port ${port}`);
+  });
+}
+
+module.exports = app;

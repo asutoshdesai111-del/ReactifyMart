@@ -3,8 +3,7 @@ import Header from "../layout/header/header";
 import Footer from "../layout/footer/footer";
 import PurchaseComp from "../components/Purchase/purchaseComp";
 import { useParams } from "react-router-dom";
-import axios from "axios";
-import ProductDescription from "../components/productDescription/productDescription";
+import api from "../api";
 
 function Buy() {
   const [product, setProducts] = useState([]);
@@ -13,7 +12,7 @@ function Buy() {
   let { productID } = useParams();
 
   useEffect(() => {
-    axios.get("http://127.0.0.1:3001/api/products").then((response) => {
+    api.get("/api/products").then((response) => {
       const data = response.data;
       setProducts(data);
     });

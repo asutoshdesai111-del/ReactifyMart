@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import "./main.css";
 import { useFormik } from "formik";
 import * as Yup from "yup";
-import axios from "axios";
+import api from "../../api";
 
 function Login({ isOpen, handleClose, handleLogin }) {
   const [userFeedback, setUserFeedback] = useState({
@@ -24,8 +24,8 @@ function Login({ isOpen, handleClose, handleLogin }) {
         .required("Required"),
     }),
     onSubmit: (values, { resetForm }) => {
-      axios
-        .post("http://127.0.0.1:3001/api/login", values)
+      api
+        .post("/api/login", values)
         .then((response) => {
           setUserFeedback({
             show: true,
@@ -73,8 +73,8 @@ function Login({ isOpen, handleClose, handleLogin }) {
         .required("Required"),
     }),
     onSubmit: (values, { resetForm }) => {
-      axios
-        .post("http://127.0.0.1:3001/api/signup", values)
+      api
+        .post("/api/signup", values)
         .then((response) => {
           setUserFeedback({
             show: true,
@@ -114,7 +114,7 @@ function Login({ isOpen, handleClose, handleLogin }) {
         <div className="d-flex">
           <div className="intro">
             <div className="logo">
-             <img src={`${process.env.PUBLIC_URL}/assets/logoWhite.svg`}/>
+             <img src={`${process.env.PUBLIC_URL}/assets/logoWhite.svg`} alt=''/>
               <div className="hr"></div>
               <div className="slogan">
                 One Stop Solution for all of your needs!

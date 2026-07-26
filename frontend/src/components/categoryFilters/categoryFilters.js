@@ -1,12 +1,12 @@
 import React, { useEffect, useState } from 'react';
 import './main.css';
 import SideCategoryBar from '../../commonComponents/sideCategory/sideCategoryBar';
-import axios from 'axios';
+import api from '../../api';
 
 function CategoryFilter() {
 const  [data, setData] = useState([])
   useEffect(() => {
-    axios.get("http://127.0.0.1:3001/api/categories")
+    api.get("/api/categories")
       .then((response) => {
       setData(response.data);
       })

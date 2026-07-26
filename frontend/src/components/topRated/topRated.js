@@ -6,7 +6,7 @@ function TopRated(props) {
   const category = props.category;
   const productData = props.data;
   const filteredData = [];
-  productData.map((item) => {
+  productData.forEach((item) => {
     if (item.category === category) {
       filteredData.push(item);
     }

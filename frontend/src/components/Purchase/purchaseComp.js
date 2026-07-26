@@ -3,7 +3,7 @@ import "./main.css";
 import { Formik, Form, Field, ErrorMessage } from "formik";
 import * as Yup from "yup";
 import ProductDescription from "../productDescription/productDescription";
-import axios from "axios";
+import api from "../../api";
 import PopUp from "../../commonComponents/popup/popup";
 
 function PurchaseComp(props) {
@@ -45,8 +45,8 @@ const [popupMessage, setPopupMessage] = useState('');
       country: values.country,
       prPrice: total,
     }
-      axios
-      .post("http://127.0.0.1:3001/api/create-order", data)
+      api
+      .post("/api/create-order", data)
       .then(response => {
         setPopupMessage('Order placed successfully!');
         setIsPopupVisible(true); 

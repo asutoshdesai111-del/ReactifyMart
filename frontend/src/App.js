@@ -1,7 +1,6 @@
 import { Route, Routes } from 'react-router-dom';
 import './App.css';
 import Home from './pages/home';
-import Header from './layout/header/header';
 import Category from './pages/category';
 import Product from './pages/product';
 import NotFound from './layout/notFound/notFound';

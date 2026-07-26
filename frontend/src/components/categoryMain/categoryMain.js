@@ -1,6 +1,5 @@
-import React, { useState } from 'react'
+import React from 'react'
 import './main.css'
-import CategoryFilter from '../categoryFilters/categoryFilters'
 import CategoryResults from '../categoryresult/categoryResults'
 
 function CategoryMain() {
