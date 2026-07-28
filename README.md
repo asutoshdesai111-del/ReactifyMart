@@ -11,8 +11,6 @@ run seasonal sales, and check out with Razorpay.
 
 ![Category, brand, and product sections](screenshots/sections.png)
 
-![Mobile view](screenshots/mobile.png)
-
 ## Features
 
 - Category, brand, and search-driven product browsing
